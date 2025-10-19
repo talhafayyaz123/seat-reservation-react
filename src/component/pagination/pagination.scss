@@ -1,0 +1,44 @@
+.pagination.pretty {
+  border: 1px solid #d0d6df;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.pagination.pretty .page-link {
+  border: 0; // kill Bootstrap borders
+  border-radius: 0; // no rounded corners per-cell
+  width: 60px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #1666ff;
+  background: #fff;
+  padding: 0;
+}
+
+/* vertical dividers between cells */
+.pagination.pretty .page-item + .page-item .page-link {
+  border-left: 1px solid #d0d6df;
+}
+
+/* narrower arrow cells */
+.pagination.pretty .page-item.arrow .page-link {
+  width: 45px;
+}
+
+/* active (solid blue block) */
+.pagination.pretty .page-item.active .page-link {
+  background: #1666ff;
+  color: #fff;
+}
+
+/* subtle hover for non-active cells */
+.pagination.pretty .page-item:not(.active) .page-link:hover {
+  background: rgba(22, 102, 255, 0.08);
+}
+.cursor-pointer {
+  cursor: pointer !important;
+}

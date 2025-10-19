@@ -1,0 +1,46 @@
+.user-form-container {
+  min-height: 100vh;
+
+  .form-box {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+  }
+
+  .user-select {
+    width: 60%;
+    height: 45px;
+    border-radius: 8px;
+  }
+
+  .user-form {
+    height: 45px;
+    width: 80%;
+    border-radius: 8px;
+  }
+
+  .btn-warning {
+    background-color: #f0b342;
+    border-color: #f0b342;
+
+    &:hover {
+      background-color: #e6a832;
+      border-color: #e6a832;
+    }
+  }
+  .btn-size {
+    width: 100%;
+    height: 40px;
+  }
+  .btn-delete {
+    background-color: red;
+  }
+
+  .form-control,
+  .form-select {
+    background-color: #ffffff !important;
+    border-radius: 6px;
+    padding: 0.6rem 0.75rem;
+    font-size: 1rem;
+  }
+}

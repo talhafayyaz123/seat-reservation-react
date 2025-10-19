@@ -1,0 +1,183 @@
+@import "../../assets/css/mixin.scss";
+.admindashboard {
+  width: 300px;
+  height: 100%;
+  z-index: 1001;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background-color: #343a40;
+  // background: #343a40 url(../../assets/images/menu-bg.png) repeat-x bottom
+  // center;
+  .top {
+    height: 100vh;
+    overflow: auto;
+    @include respond-to(media-lg) {
+      height: calc(100vh - 160px);
+    }
+  }
+  @include respond-to(media-lg) {
+    display: none;
+  }
+  &.open {
+    @include respond-to(media-lg) {
+      display: block;
+      height: calc(100% - 85px);
+      top: 85px;
+      left: 15px;
+      width: calc(100% - 30px);
+    }
+  }
+
+  .dbLogo {
+    padding: 25px;
+    img {
+      width: 155px;
+    }
+    @include respond-to(media-lg) {
+      display: none;
+    }
+  }
+  .dashboardMenu {
+    .collapse {
+      a {
+        &:hover,
+        &.active {
+          background: #767676;
+        }
+      }
+    }
+    padding: 0 25px 25px 25px;
+    margin: 0;
+    @include respond-to(media-lg) {
+      padding: 15px 25px 25px 25px;
+    }
+    li {
+      margin-bottom: 3px;
+      a {
+        color: #c2c7d0;
+        font-size: 16px;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        border-radius: 0.25rem;
+        padding: 0.5rem 1rem;
+        height: 45px;
+        svg {
+          margin-right: 15px;
+          font-size: 22px;
+          path {
+            fill: #c2c7d0;
+          }
+        }
+        &:hover,
+        &.active {
+          svg {
+            fill: #fff;
+            path {
+              fill: #fff;
+            }
+          }
+        }
+        &:hover {
+          background-color: rgba(255, 255, 255, 0.1);
+          color: #fff;
+        }
+        &.active {
+          background-color: #f0b342;
+          color: #fff;
+        }
+      }
+    }
+  }
+}
+
+.admin.mobMenu {
+  display: none;
+  @include respond-to(media-lg) {
+    display: block;
+    position: fixed;
+    right: 20px;
+    top: 14px;
+    z-index: 102;
+    font-size: 40px;
+  }
+}
+.addVehicleMob {
+  display: none;
+  @include respond-to(media-sm) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 20px;
+    background: $primary;
+    border-radius: $borderRad;
+    height: 55px;
+    color: #fff;
+    text-align: center;
+    font-weight: 500;
+    font-size: 15px;
+  }
+  .addVehicleMob {
+    height: 40px;
+    border-radius: 10px;
+  }
+}
+
+.dbFooter {
+  height: 75px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  border-top: 1px solid #fff;
+}
+
+.vehicleInfo-table-form {
+  .vehicleInfo-form {
+    width: 50%;
+    border-radius: 7px;
+    padding: 5px 10px;
+    border: 1px solid #d6d6d6;
+  }
+}
+
+.unread-notification {
+  font-weight: bold !important;
+  background-color: #f0f8ff !important; /* light blue */
+}
+
+.read-notification {
+  font-weight: normal !important;
+  background-color: transparent !important;
+}
+
+.unread-notification:hover,
+.read-notification:hover {
+  background-color: #e9f4ff !important;
+  cursor: pointer !important;
+}
+
+// .adminConfiguration {
+//   .btn-primary {
+//     background-color: #f0b342;
+//     border-color: #f0b342;
+//     color: #fff;
+//     font-weight: 500;
+//     padding: 0.45rem 1.2rem;
+//     border-radius: 6px;
+//   }
+
+//   .btn-primary:hover {
+//     background-color: #e6a832 !important;
+//     border-color: #e6a832 !important;
+//   }
+//   .btn-edit {
+//     background-color: transparent;
+//     border-color: black;
+//     color: black;
+//   }
+//   .btn-edit:hover {
+//     background-color: transparent;
+//     border-color: black;
+//   }
+// }

@@ -1,0 +1,61 @@
+/* myvenders.scss */
+.adminParents {
+  .email-filter-container {
+    background-color: #f8fafc;
+  }
+
+  .selected-info {
+    font-size: smaller;
+    color: #1f2937;
+  }
+
+  .custom-field {
+    width: 50%;
+    padding: 0.65rem !important;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    padding: 12px;
+  }
+
+  .btn-primary {
+    background-color: #f0b342;
+    border-color: #f0b342;
+    color: #fff;
+    font-weight: 500;
+    padding: 0.45rem 1.2rem;
+    border-radius: 6px;
+  }
+
+  .btn-primary:hover {
+    background-color: #e6a832 !important;
+    border-color: #e6a832 !important;
+  }
+  .parent-footer {
+    .parents-count {
+      font-size: 1rem;
+      color: #1f2937;
+    }
+
+    .btn-showall {
+      font-weight: 500;
+      padding: 0.6rem 1.2rem;
+      background-color: #6c757d;
+      border: transparent;
+    }
+
+    .page-item .page-link {
+      color: #007bff;
+      border: 1px solid #dee2e6;
+    }
+
+    .page-item.active .page-link {
+      background-color: #007bff;
+      color: white;
+      border-color: #007bff;
+    }
+
+    .page-link {
+      padding: 0.4rem 0.75rem;
+    }
+  }
+}

@@ -1,0 +1,84 @@
+$bg-color: #eee;
+$primary-color: #ff7f50;
+$button-color: #f0b342;
+$button-hover: #333;
+$text-color: #333;
+$input-border: #ccc;
+$icon-color: #555;
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  background-color: $bg-color;
+  font-family: "Open Sans", sans-serif;
+  .logo {
+    margin-bottom: 20px;
+  }
+}
+
+.login-container {
+  background-color: #fff;
+  padding: 1.25rem;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  width: 500px;
+
+  h1 {
+    color: $primary-color;
+    font-size: 22px;
+    margin: 5px 0 0 0;
+  }
+  p {
+    font-size: 26px;
+    font-weight: 600;
+    margin: 0;
+    padding: 0 20px 20px;
+    text-align: center;
+  }
+
+  .input-group {
+    position: relative;
+    input {
+      border: 1px solid #d6d6d6;
+      border-radius: 6px;
+      height: 48px;
+      outline: none;
+    }
+    input:focus {
+      outline: none;
+      box-shadow: none;
+    }
+
+    .input-group-append {
+      margin-left: -1px;
+      .input-group-text {
+        height: 48px;
+        color: #495057;
+        background-color: #e9ecef;
+        border: 1px solid #ced4da;
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+      }
+    }
+  }
+
+  .login-btn {
+    background-color: $button-color;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+
+    &:hover {
+      background-color: $button-hover;
+    }
+  }
+}

@@ -1,0 +1,25 @@
+.adminConfiguration {
+  .btn-secondary {
+    background-color: #f0b342 !important;
+    border-color: #f0b342 !important;
+    color: #fff;
+    font-weight: 500;
+    padding: 0.45rem 1.2rem;
+    border-radius: 6px;
+  }
+
+  .btn-secondary:hover {
+    background-color: #e6a832 !important;
+    border-color: #e6a832 !important;
+  }
+  .btn-edit {
+    background-color: white;
+    border-color: black;
+    color: black;
+  }
+  .btn-edit:hover {
+    background-color: white !important;
+    border-color: black !important;
+    color: black !important;
+  }
+}
